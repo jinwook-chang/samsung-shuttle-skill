@@ -1,0 +1,4 @@
+interface:
+  display_name: "Samsung Shuttle"
+  short_description: "Check Samsung shuttle times on ShuttleGo"
+  default_prompt: "Use $samsung-shuttle to check the next Samsung shuttle time from Gangnam Station to Samsung Electronics Suwon."
